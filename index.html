@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORÉE — Haute Parfumerie Botanique | Grasse · Kyoto</title>
+  <meta name="description" content="ORÉE is an independent botanical perfumery crafting architectural extraits de parfum in small numbered batches between Grasse and Kyoto." />
+
+  <!-- Fonts: Bodoni Moda (Haute Couture Didone serif), Cinzel (engraved display capitals), Jost (Futura-inspired luxury sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Cinzel:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle editorial grain & custom cursor -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo" aria-label="ORÉE Home">
+        <span class="brand-wordmark">ORÉE</span>
+        <span class="brand-sub">GRASSE · KYOTO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#consultation" class="nav-link">Scent Finder</a>
+        <a href="#atelier" class="nav-link">Raw Materials</a>
+        <a href="#coffret" class="nav-link">Discovery Set</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-trigger" id="openCartBtn" aria-label="Open Shopping Bag">
+          <span class="cart-label">Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <p class="mono-label">Navigation</p>
+      <a href="#collection" class="mobile-link">01 — Collection</a>
+      <a href="#consultation" class="mobile-link">02 — Scent Finder</a>
+      <a href="#atelier" class="mobile-link">03 — Raw Materials</a>
+      <a href="#coffret" class="mobile-link">04 — Discovery Coffret</a>
+      <div class="mobile-nav-footer">
+        <span class="mono-label">43°39'N 6°55'E · Grasse</span>
+        <span class="mono-label">35°00'N 135°46'E · Kyoto</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-bottle.jpg"
+          alt="ORÉE sculptural amber glass perfume bottle resting on raw dark basalt stone in warm chiaroscuro light"
+          class="hero-img"
+        />
+        <div class="hero-scrim"></div>
+        <canvas id="mistCanvas" class="mist-canvas" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-meta reveal">
+          <span class="mono-pill">BATCH NO. 014 · AUTUMN / WINTER</span>
+          <span class="mono-coord">22–28% EXTRAIT DE PARFUM</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Architecture<br />
+          <em>of the</em> Unseen.
+        </h1>
+
+        <p class="hero-lead reveal">
+          Botanical extraits macerated for ninety days in dark glass.
+          Composed between the stone terraces of Grasse and the cedar forests of Kyoto.
+        </p>
+
+        <div class="hero-cta-group reveal">
+          <a href="#collection" class="btn btn-primary">
+            <span>Explore the Collection</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#consultation" class="btn btn-ghost">Take the Scent Ritual</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span class="mono-label">SCROLL</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE / MANIFESTO STRIP -->
+    <section class="marquee-strip" aria-label="Maison Standards">
+      <div class="marquee-track">
+        <span>COLD-MACERATED 90 DAYS</span>
+        <span class="dot">◆</span>
+        <span>SMALL NUMBERED BATCHES</span>
+        <span class="dot">◆</span>
+        <span>WILD-HARVESTED BOTANICALS</span>
+        <span class="dot">◆</span>
+        <span>ZERO SYNTHETIC DYES</span>
+        <span class="dot">◆</span>
+        <span>REFILLABLE ARCHITECTURAL GLASS</span>
+        <span class="dot">◆</span>
+        <span>COLD-MACERATED 90 DAYS</span>
+        <span class="dot">◆</span>
+        <span>SMALL NUMBERED BATCHES</span>
+        <span class="dot">◆</span>
+        <span>WILD-HARVESTED BOTANICALS</span>
+        <span class="dot">◆</span>
+        <span>ZERO SYNTHETIC DYES</span>
+        <span class="dot">◆</span>
+        <span>REFILLABLE ARCHITECTURAL GLASS</span>
+        <span class="dot">◆</span>
+      </div>
+    </section>
+
+    <!-- COLLECTION / OLFACTORY INDEX -->
+    <section class="section collection-section" id="collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="mono-label">01 / OLFACTORY INDEX</p>
+            <h2 class="section-title">Signature <em>Extraits</em></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter fragrances by olfactory family">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (04)</button>
+            <button class="filter-btn" data-filter="woody" role="tab" aria-selected="false">Woody &amp; Smoked</button>
+            <button class="filter-btn" data-filter="resinous" role="tab" aria-selected="false">Resinous &amp; Dark Fruit</button>
+            <button class="filter-btn" data-filter="mineral" role="tab" aria-selected="false">Mineral &amp; Citrus</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Populated dynamically from JS data so dossiers, filters, and cart stay 100% synced -->
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SCENT FINDER / OLFACTORY RITUAL -->
+    <section class="section consultation-section" id="consultation">
+      <div class="container">
+        <div class="consultation-shell reveal">
+          <div class="consultation-intro">
+            <p class="mono-label">02 / BESPOKE CONSULTATION</p>
+            <h2 class="section-title">The Olfactory <em>Ritual</em></h2>
+            <p class="section-desc">
+              Answer three sensory prompts. Our digital perfumer will compose a personal recommendation tailored to your atmosphere, texture, and desired sillage.
+            </p>
+            <div class="ritual-progress" aria-label="Consultation progress">
+              <div class="progress-step active" data-step="1"><span>01</span> Atmosphere</div>
+              <div class="progress-step" data-step="2"><span>02</span> Texture</div>
+              <div class="progress-step" data-step="3"><span>03</span> Sillage</div>
+            </div>
+          </div>
+
+          <div class="consultation-stage" id="consultationStage">
+            <!-- Step 1 -->
+            <div class="ritual-panel active" data-panel="1">
+              <p class="ritual-question">Which hour feels most like your own?</p>
+              <div class="ritual-options">
+                <button class="ritual-card" data-key="atmosphere" data-value="mist">
+                  <span class="mono-label">05:30 AM</span>
+                  <strong>Cedar Forest After Rain</strong>
+                  <span>Wet bark, cool mountain fog, temple silence.</span>
+                </button>
+                <button class="ritual-card" data-key="atmosphere" data-value="dusk">
+                  <span class="mono-label">06:15 PM</span>
+                  <strong>Sun-Warmed Orchard at Dusk</strong>
+                  <span>Split black figs, crushed leaves, limestone heat.</span>
+                </button>
+                <button class="ritual-card" data-key="atmosphere" data-value="midnight">
+                  <span class="mono-label">11:45 PM</span>
+                  <strong>Embers in a Library</strong>
+                  <span>Smoked resin, charred cedar, amber shadow.</span>
+                </button>
+                <button class="ritual-card" data-key="atmosphere" data-value="coast">
+                  <span class="mono-label">02:00 PM</span>
+                  <strong>Wind-Swept Basalt Coast</strong>
+                  <span>Sea salt spray, cold stone, bitter citrus peel.</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="ritual-panel" data-panel="2">
+              <p class="ritual-question">Choose a tactile material to wear on skin.</p>
+              <div class="ritual-options">
+                <button class="ritual-card" data-key="texture" data-value="wood">
+                  <span class="mono-label">RAW TIMBER</span>
+                  <strong>Brushed Japanese Cypress</strong>
+                  <span>Dry, architectural, meditative and clean.</span>
+                </button>
+                <button class="ritual-card" data-key="texture" data-value="velvet">
+                  <span class="mono-label">DARK VELVET</span>
+                  <strong>Sap &amp; Warm Suede</strong>
+                  <span>Sensual, lush, slightly bitter and enveloping.</span>
+                </button>
+                <button class="ritual-card" data-key="texture" data-value="resin">
+                  <span class="mono-label">MOLTEN AMBER</span>
+                  <strong>Smoked Incense &amp; Resin</strong>
+                  <span>Deep, balsamic, glowing with quiet intensity.</span>
+                </button>
+                <button class="ritual-card" data-key="texture" data-value="stone">
+                  <span class="mono-label">WET SLATE</span>
+                  <strong>Chilled Mineral &amp; Linen</strong>
+                  <span>Crisp, airy, translucent and crystalline.</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="ritual-panel" data-panel="3">
+              <p class="ritual-question">How should your fragrance announce itself?</p>
+              <div class="ritual-options">
+                <button class="ritual-card" data-key="sillage" data-value="intimate">
+                  <span class="mono-label">SKIN SCENT</span>
+                  <strong>Intimate &amp; Close</strong>
+                  <span>Discovered only in an embrace.</span>
+                </button>
+                <button class="ritual-card" data-key="sillage" data-value="moderate">
+                  <span class="mono-label">MEASURED AURA</span>
+                  <strong>Architectural Presence</strong>
+                  <span>A poised halo that lingers softly in motion.</span>
+                </button>
+                <button class="ritual-card" data-key="sillage" data-value="bold">
+                  <span class="mono-label">UNMISTAKABLE TRAIL</span>
+                  <strong>Nocturnal Sillage</strong>
+                  <span>Magnetic, lasting well into the next morning.</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Result Panel -->
+            <div class="ritual-panel ritual-result" data-panel="result" id="ritualResult">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RAW MATERIALS / ATELIER -->
+    <section class="section atelier-section" id="atelier">
+      <div class="container">
+        <div class="atelier-grid">
+          <div class="atelier-visual reveal">
+            <div class="atelier-img-frame">
+              <img
+                src="assets/images/atelier-botanicals.jpg"
+                alt="ORÉE perfumery workbench with amber apothecary bottles, glass pipettes, raw frankincense resin, vetiver roots, and bergamot rind"
+                loading="lazy"
+              />
+            </div>
+            <div class="atelier-caption">
+              <span class="mono-label">ATELIER ARCHIVE · NO. 07</span>
+              <span class="mono-label">EXTRACTION: STEAM &amp; CO₂</span>
+            </div>
+          </div>
+
+          <div class="atelier-content reveal">
+            <p class="mono-label">03 / RAW MATERIA</p>
+            <h2 class="section-title">Harvested at the <em>Threshold</em></h2>
+            <p class="section-desc">
+              Every ORÉE extrait begins with single-origin harvests distilled at low pressure to preserve the fleeting top molecules often lost to industrial perfumery. Select a specimen below to inspect its provenance.
+            </p>
+
+            <div class="ingredient-list" role="tablist" aria-label="Botanical Specimens">
+              <button class="ingredient-item active" data-ingredient="hinoki" role="tab" aria-selected="true">
+                <span class="ing-num">01</span>
+                <span class="ing-name">Kiso Hinoki Bark</span>
+                <span class="ing-origin">Nagano, Japan</span>
+              </button>
+              <button class="ingredient-item" data-ingredient="fig" role="tab" aria-selected="false">
+                <span class="ing-num">02</span>
+                <span class="ing-name">Noire de Caromb Fig</span>
+                <span class="ing-origin">Provence, France</span>
+              </button>
+              <button class="ingredient-item" data-ingredient="frankincense" role="tab" aria-selected="false">
+                <span class="ing-num">03</span>
+                <span class="ing-name">Hojari Frankincense</span>
+                <span class="ing-origin">Dhofar, Oman</span>
+              </button>
+              <button class="ingredient-item" data-ingredient="bergamot" role="tab" aria-selected="false">
+                <span class="ing-num">04</span>
+                <span class="ing-name">Green Bergamot Peel</span>
+                <span class="ing-origin">Calabria, Italy</span>
+              </button>
+            </div>
+
+            <div class="specimen-card" id="specimenCard">
+              <!-- Updated dynamically by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCOVERY COFFRET FEATURE -->
+    <section class="section coffret-section" id="coffret">
+      <div class="container">
+        <div class="coffret-banner reveal">
+          <div class="coffret-copy">
+            <p class="mono-label">04 / THE INTRODUCTION</p>
+            <h2 class="section-title">The 4 × 2ml <em>Discovery Coffret</em></h2>
+            <p class="section-desc">
+              Experience all four architectural extraits on your own skin across seasons and light. Presented in a debossed mineral-paper folio with linen blotters and a $45 credit toward any full 50ml or 100ml flacon.
+            </p>
+            <div class="coffret-specs">
+              <div>
+                <span class="mono-label">CONTENTS</span>
+                <strong>4 × 2ml Glass Atomizers</strong>
+              </div>
+              <div>
+                <span class="mono-label">CREDIT</span>
+                <strong>$45 Toward Full Flacon</strong>
+              </div>
+              <div>
+                <span class="mono-label">PRICE</span>
+                <strong>$45 USD</strong>
+              </div>
+            </div>
+            <div class="coffret-actions">
+              <button class="btn btn-primary" id="addCoffretBtn">Add Discovery Coffret — $45</button>
+            </div>
+          </div>
+
+          <div class="coffret-visual" aria-hidden="true">
+            <div class="vial-rack">
+              <div class="vial">
+                <div class="vial-cap"></div>
+                <div class="vial-glass"><div class="vial-liquid v-hinoki"></div></div>
+                <span class="mono-label">01</span>
+              </div>
+              <div class="vial">
+                <div class="vial-cap"></div>
+                <div class="vial-glass"><div class="vial-liquid v-figue"></div></div>
+                <span class="mono-label">02</span>
+              </div>
+              <div class="vial">
+                <div class="vial-cap"></div>
+                <div class="vial-glass"><div class="vial-liquid v-ambre"></div></div>
+                <span class="mono-label">03</span>
+              </div>
+              <div class="vial">
+                <div class="vial-cap"></div>
+                <div class="vial-glass"><div class="vial-liquid v-sel"></div></div>
+                <span class="mono-label">04</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER / PRIVATE LIST -->
+    <section class="section journal-section">
+      <div class="container journal-inner reveal">
+        <p class="mono-label">THE PRIVATE LEDGER</p>
+        <h2 class="section-title">Receive <em>Batch Releases</em></h2>
+        <p class="section-desc">
+          Quiet dispatches when new macerations are bottled, plus invitations to private olfactory salons in Paris, Kyoto, and New York.
+        </p>
+        <form class="ledger-form" id="ledgerForm">
+          <label for="ledgerEmail" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="ledgerEmail"
+            placeholder="Enter your email address"
+            required
+            autocomplete="email"
+          />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="ledger-feedback" id="ledgerFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-wordmark">ORÉE</span>
+          <p>Haute Parfumerie Botanique.<br />Composed in Grasse, distilled in Kyoto.</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="mono-label">ATELIERS</p>
+          <ul>
+            <li>14 Rue des Fontaines, Grasse</li>
+            <li>Nakagyo-ku, Kyoto 604-8006</li>
+            <li>By Private Appointment</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="mono-label">MAISON</p>
+          <ul>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#consultation">Scent Ritual</a></li>
+            <li><a href="#atelier">Raw Materia</a></li>
+            <li><a href="#coffret">Discovery Coffret</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="mono-label">CLIENT CARE</p>
+          <ul>
+            <li>Complimentary Engraving</li>
+            <li>Flacon Refill Program</li>
+            <li>concierge@oree-parfums.sample</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono-label">© 2026 MAISON ORÉE · SAMPLE EDITORIAL SITE</span>
+        <span class="mono-label">ALL FORMULATIONS CRUELTY-FREE &amp; BOTANICAL</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCENT DOSSIER MODAL / DRAWER -->
+  <div class="overlay-backdrop" id="dossierBackdrop" aria-hidden="true"></div>
+  <aside class="dossier-drawer" id="dossierDrawer" role="dialog" aria-modal="true" aria-labelledby="dossierTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="mono-label" id="dossierBatch">BATCH NO.</span>
+      <button class="icon-close" id="closeDossierBtn" aria-label="Close scent dossier">&times;</button>
+    </div>
+    <div class="dossier-body" id="dossierBody">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- SHOPPING BAG DRAWER -->
+  <div class="overlay-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartHeading" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="cartHeading">Your Bag</h2>
+      <button class="icon-close" id="closeCartBtn" aria-label="Close shopping bag">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-perk">
+        <span class="mono-label">COMPLIMENTARY</span>
+        <span>Two 2ml archival samples &amp; linen pouch included.</span>
+      </div>
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0</strong>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Sample Checkout</button>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
